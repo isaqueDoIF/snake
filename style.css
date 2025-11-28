@@ -1,0 +1,31 @@
+body{
+  background-color: black;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.grid {
+  width: 400px;
+  height: 400px;
+  display: flex;
+  flex-wrap: wrap;
+  border-style: solid;
+}
+
+.grid div {
+  width: 40px;
+  height: 40px;
+}
+
+.snake {
+  background-color: rgb(24, 143, 0);
+  border-radius: 3px;
+}
+
+.apple {
+  background-color: rgb(255, 0, 0);
+  border-radius: 50%;
+}
